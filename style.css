@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgb(29, 29, 29);
+    color: white;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+#tabuleiro {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 5px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.celula {
+    background-color: rgb(54, 53, 53);
+    font-size: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 8px;
+    transition:  .3s;
+}
+
+.celula:hover {
+    background-color: rgb(41, 40, 40);
+}
+
+#reiniciar {
+    background-color: antiquewhite;
+    border: none;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
